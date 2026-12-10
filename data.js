@@ -11,3 +11,7 @@ const topPlayers = players
   .filter((p) => p.score >= 1500)
   .map((p) => p.username);
 console.log("Q1 - Top players:", topPlayers);
+
+const totalScore = players.reduce((sum, p ) => sum + p.score, 0);
+const avgScore = totalScore / players.length;
+console.log(`Q2 - Total score: ${totalScore}, average: ${avgScore}`);
