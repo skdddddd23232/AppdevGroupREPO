@@ -12,6 +12,14 @@ const topPlayers = players
   .map((p) => p.username);
 console.log("Q1 - Top players:", topPlayers);
 
+// DARREN!!
 const totalScore = players.reduce((sum, p ) => sum + p.score, 0);
 const avgScore = totalScore / players.length;
 console.log(`Q2 - Total score: ${totalScore}, average: ${avgScore}`);
+
+// Johan!!
+const perClass = players.reduce((counts, p) => {
+  counts[p.class] = (counts[p.class] ?? 0) + 1;
+  return counts;
+}, {});
+console.log("Q3 - Players per class:", perClass);
